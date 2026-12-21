@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Mis enlaces | JP Dashboard</title>
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script src="js/links.js" defer></script>
+  <script src="js/background.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <a href="index.html">JP Dashboard</a>
+    <a href="index.html">Volver al inicio</a>
+  </header>
+
+  <main class="module-page">
+
+    <section class="dashboard-card links-card">
+
+      <h1>Mis enlaces favoritos</h1>
+
+      <p>Guarda tus páginas web favoritas en un solo lugar.</p>
+
+      <form id="links-form">
+
+        <label for="link-title">Nombre del enlace</label>
+
+        <input
+          type="text"
+          id="link-title"
+          placeholder="Ejemplo: GitHub"
+          required
+        >
+
+        <label for="link-url">Dirección web</label>
+
+        <input
+          type="url"
+          id="link-url"
+          placeholder="https://github.com"
+          required
+        >
+
+        <button type="submit">Añadir enlace</button>
+
+      </form>
+
+      <p id="links-message" role="status"></p>
+
+      <ul id="links-list"></ul>
+
+    </section>
+
+  </main>
+
+</body>
+</html>

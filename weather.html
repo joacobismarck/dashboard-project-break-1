@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Estación meteorológica | JP Dashboard</title>
+
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script src="js/weather.js" defer></script>
+  <script src="js/background.js" defer></script>
+</head>
+
+<body>
+
+  <header>
+    <a href="index.html">JP Dashboard</a>
+    <a href="index.html">Volver al inicio</a>
+  </header>
+
+  <main class="module-page">
+
+    <section class="dashboard-card weather-card">
+
+      <h1>Estación meteorológica</h1>
+
+      <p id="weather-status" role="status">Cargando clima...</p>
+
+      <div id="weather-location"></div>
+
+      <div id="weather-current"></div>
+
+      <div id="weather-details"></div>
+
+      <h2>Previsión por horas</h2>
+
+      <div id="weather-forecast"></div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
